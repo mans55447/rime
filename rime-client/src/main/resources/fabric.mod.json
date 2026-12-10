@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "rime",
+  "version": "${version}",
+  "name": "Rime",
+  "description": "Rime - a cold, quiet utility client.",
+  "authors": ["Sahil JB"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.rime.mc.RimeClient"]
+  },
+  "mixins": ["rime.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
